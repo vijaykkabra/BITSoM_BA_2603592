@@ -1,0 +1,4 @@
+mean_z_growth = 1.5227
+mean_z_literacy = 1.2624
+mean_z_internet = 0.9761
+north_star_score = 1.2806

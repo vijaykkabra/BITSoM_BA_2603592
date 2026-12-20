@@ -1,0 +1,5 @@
+total_states_analyzed = 12
+total_projected_population_2021 = 391511090
+correlation_income_vs_internet = 0.7858
+correlation_income_vs_smartphone = 0.7514
+correlation_literacy_vs_internet = 0.4329
