@@ -1,0 +1,4 @@
+metric_pair,pearson_correlation
+per_capita_income_vs_internet_users,0.7858112969512278
+per_capita_income_vs_smartphone_users,0.7513993264538198
+literacy_rate_vs_internet_users,0.4328605620161625
