@@ -17,6 +17,12 @@ To replicate the pipeline and reproduce the analysis, execute the cells or scrip
    # Implements Phase A and creates outputs/part_a_results.txt
    python3 code/part_a.py
    ```
+3. **Pipeline Phase C (Scoring, Stability Analysis & Export):**
+   Run the final ranking algorithms to generate the prioritized launch list:
+   ```bash
+   # Implements Phase C, outputs/part_c_results.txt, and outputs/part_c_top10.csv
+   python3 code/part_c.py
+   ```
 
 ---
 
@@ -30,3 +36,5 @@ For verification, the initial raw datasets must match the following parameters:
 
 ---
 
+## 🤖 AI Assistance Note
+*Note: This data pipeline, statistical validation, regression scaffolding, and visualization set were fully code-generated and documented with the assistance of a large language model AI orchestrator in Google Colab.*
